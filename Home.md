@@ -11,5 +11,8 @@ The mod will soon incorporate two new datasets as part of the next major improve
 - WWF Biomes map
 - Copernicus Global Dynamic Land Cover map
 
+### Dependencies
+- [TerraPlusPlus](https://github.com/BuildTheEarth/terraplusplus) [**REQUIRED**]
+
 ### Attribution and build instructions
 Attribution statements about the used datasets can be found [here](https://github.com/DavixDevelop/terracommondatasets/wiki/Attribution), and the build instructions [here](https://github.com/DavixDevelop/terracommondatasets/wiki/Build-Instructions).
